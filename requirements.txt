@@ -1,0 +1,6 @@
+fastapi
+python-dotenv
+sentencepiece
+torch
+transformers
+uvicorn
