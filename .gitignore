@@ -205,3 +205,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+jobs
+
+env-madlad
+smoke-test.py
+test-gemma.py
+translate-api-gemma.py
+translate-api.py
